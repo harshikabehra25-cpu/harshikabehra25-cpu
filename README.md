@@ -15,3 +15,5 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 [![GitHub Streak](https://demolab.com)](https://git.io/streak-stats)
+
+[![GitHub Streak](https://demolab.com)](https://git.io)
